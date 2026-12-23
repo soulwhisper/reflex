@@ -10,7 +10,7 @@
 ARG MODEL_REPO=tozp/laya-onnx
 ARG MODEL_FILE=model.onnx
 
-FROM python:3.14-slim@sha256:caaf356f40667c496d405780745b9ac25771c189a51dfcc42430d531ea09f8a2 AS base
+FROM python:3.15-slim@sha256:0f67aa500f18586fe4e9bb124c4431661e28e5254fddab76027fc8b8fc751b8a AS base
 
 WORKDIR /app
 COPY requirements.txt .
